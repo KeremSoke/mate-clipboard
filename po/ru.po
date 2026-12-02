@@ -1,0 +1,268 @@
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the mate-clipman package.
+#
+# SPDX-FileCopyrightText: 2026 Mariya Shikunova <maremarie@altlinux.org>
+msgid ""
+msgstr ""
+"Project-Id-Version: mate-clipman\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-24 01:10-0700\n"
+"PO-Revision-Date: 2026-12-02 14:08+0300\n"
+"Last-Translator: Mariya Shikunova <maremarie@altlinux.org>\n"
+"Language-Team: Basealt Translation Team\n"
+"Language: ru_RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Lokalize 26.04.3\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<="
+"4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+#: src/applet.vala:53 src/history-popup.vala:70
+msgid "Clipboard History"
+msgstr "История буфера обмена"
+
+#: src/applet.vala:61
+msgid "_Preferences"
+msgstr "_Параметры"
+
+#: src/applet.vala:63
+msgid "_Clear History"
+msgstr "_Очистить историю"
+
+#: src/applet.vala:65
+msgid "_About"
+msgstr "О п_рограмме"
+
+#: src/applet.vala:98
+msgid "MATE Clipboard Manager"
+msgstr "Менеджер буфера обмена MATE"
+
+#: src/applet.vala:100
+msgid "A clipboard history manager for MATE Desktop"
+msgstr "Менеджер истории буфера обмена для рабочего стола MATE"
+
+#: src/entry.vala:112
+#, c-format
+msgid "[Image %dx%d]"
+msgstr "[Изображение %dx%d]"
+
+#: src/entry.vala:117
+#, c-format
+msgid "[File: %s]"
+msgstr "[Файл: %s]"
+
+#: src/entry.vala:119
+#, c-format
+msgid "[%u files]"
+msgstr "[Файлов: %u]"
+
+#: src/history-popup.vala:106
+msgid "Search history..."
+msgstr "Поиск по истории..."
+
+#: src/history-popup.vala:111
+msgid "Clear all history"
+msgstr "Очистить всю историю"
+
+#. Empty state
+#: src/history-popup.vala:132
+msgid "No clipboard history"
+msgstr "История буфера обмена пуста"
+
+#: src/history-popup.vala:416
+msgid "Delete this item"
+msgstr "Удалить этот элемент"
+
+#: src/preferences.vala:35
+msgid "Clipboard Manager Preferences"
+msgstr "Параметры менеджера буфера обмена"
+
+#: src/preferences.vala:38
+msgid "_Close"
+msgstr "_Закрыть"
+
+#. General section
+#: src/preferences.vala:47
+msgid "General"
+msgstr "Общие"
+
+#: src/preferences.vala:54
+msgid "History size:"
+msgstr "Размер истории:"
+
+#: src/preferences.vala:59
+msgid "Maximum number of items to keep in history"
+msgstr "Максимальное количество элементов, хранимых в истории"
+
+#: src/preferences.vala:63
+msgid "Keep clipboard content when source closes"
+msgstr "Сохранять содержимое буфера обмена после закрытия приложения-источника"
+
+#: src/preferences.vala:64
+msgid "Restore clipboard content when the application that copied it closes"
+msgstr ""
+"Восстанавливать содержимое буфера обмена после закрытия приложения, скопировав"
+"шего его"
+
+#: src/preferences.vala:65
+msgid "Confirm before clearing history"
+msgstr "Запрашивать подтверждение перед очисткой истории"
+
+#: src/preferences.vala:67
+msgid "Automatically paste when selecting from history"
+msgstr "Автоматически вставлять при выборе элемента из истории"
+
+#: src/preferences.vala:70 src/preferences.vala:90
+msgid "Not available on Wayland"
+msgstr "Недоступно в Wayland"
+
+#. History dialog section
+#: src/preferences.vala:74
+msgid "History Dialog"
+msgstr "Окно истории"
+
+#: src/preferences.vala:76
+msgid "Open the keyboard shortcut dialog at the mouse pointer"
+msgstr "Открывать окно истории у указателя мыши"
+
+#: src/preferences.vala:77
+msgid "Open the keyboard shortcut dialog next to the panel applet"
+msgstr "Открывать окно истории рядом с апплетом на панели"
+
+#: src/preferences.vala:93
+msgid ""
+"To open the history with a key, add this command as a custom shortcut in the "
+"Control Center:"
+msgstr ""
+"Чтобы открывать историю с клавиатуры, добавьте команду в Центре управления как"
+" пользовательскую комбинацию клавиш:"
+
+#: src/preferences.vala:106
+msgid "Copy command"
+msgstr "Копировать команду"
+
+#. Clipboard section
+#: src/preferences.vala:115
+msgid "Clipboard Sources"
+msgstr "Источники буфера обмена"
+
+#: src/preferences.vala:116
+msgid "Track primary selection (middle-click paste)"
+msgstr "Отслеживать первичное выделение (вставка средней кнопкой мыши)"
+
+#: src/preferences.vala:117
+msgid "Also save text selected with the mouse"
+msgstr "Также сохранять текст, выделенный мышью"
+
+#: src/preferences.vala:118
+msgid "Synchronize clipboard and primary selection"
+msgstr "Синхронизировать буфер обмена и первичное выделение"
+
+#: src/preferences.vala:119
+msgid "Keep both selections synchronized"
+msgstr "Поддерживать синхронизацию обоих буферов"
+
+#. Content types section
+#: src/preferences.vala:122
+msgid "Content Types"
+msgstr "Типы содержимого"
+
+#: src/preferences.vala:123
+msgid "Save images to history"
+msgstr "Сохранять изображения в историю"
+
+#: src/preferences.vala:124
+msgid "Save file paths to history"
+msgstr "Сохранять пути к файлам в историю"
+
+#: src/preferences.vala:125
+msgid "Show image previews in history"
+msgstr "Показывать миниатюры изображений в истории"
+
+#. Privacy section
+#: src/preferences.vala:128
+msgid "Privacy"
+msgstr "Конфиденциальность"
+
+#: src/preferences.vala:129
+msgid "Save history to disk (encrypted)"
+msgstr "Сохранять историю на диск (в зашифрованном виде)"
+
+#: src/preferences.vala:130
+msgid ""
+"When off, history is kept in memory only and is lost when the panel restarts"
+msgstr ""
+"Если параметр отключён, история хранится только в памяти и теряется при переза"
+"пуске панели"
+
+#: src/preferences.vala:147
+msgid "Exclude pattern:"
+msgstr "Шаблон исключения:"
+
+#: src/preferences.vala:149
+msgid "Regular expression"
+msgstr "Регулярное выражение"
+
+#: src/preferences.vala:150
+msgid "Text matching this pattern will not be saved (e.g., passwords)"
+msgstr ""
+"Текст, соответствующий этому шаблону, не будет сохраняться (например, пароли)"
+
+#: src/preferences.vala:163
+msgid "History is encrypted with a key kept in your login keyring."
+msgstr ""
+"История шифруется ключом, хранящимся в связке ключей для входа в систему."
+
+#: src/preferences.vala:165
+msgid "History is kept in memory only."
+msgstr "История хранится только в памяти."
+
+#: src/preferences.vala:167
+msgid "Waiting for the login keyring…"
+msgstr "Ожидание связки ключей для входа в систему…"
+
+#: src/preferences.vala:169
+msgid "The login keyring is unavailable, so history is kept in memory only."
+msgstr ""
+"Связка ключей для входа в систему недоступна, поэтому история хранится только "
+"в памяти."
+
+#: src/preferences.vala:171
+msgid "History will be saved, encrypted, after the panel restarts."
+msgstr "История будет сохранена в зашифрованном виде после перезапуска панели."
+
+#: src/service.vala:132
+msgid ""
+"Clipboard Manager is not installed correctly: its settings schema is missing."
+msgstr ""
+"Менеджер буфера обмена установлен некорректно: отсутствует его схема параметро"
+"в."
+
+#: src/service.vala:332
+msgid "Clear all clipboard history?"
+msgstr "Очистить всю историю буфера обмена?"
+
+#: src/service.vala:333
+msgid "This action cannot be undone."
+msgstr "Это действие нельзя отменить."
+
+#: src/vault.vala:115
+msgid "MATE Clipboard Manager history key"
+msgstr "Ключ истории менеджера буфера обмена MATE"
+
+#: data/org.mate.panel.ClipmanApplet.mate-panel-applet.desktop.in:6
+msgid "Clipman Applet Factory"
+msgstr "Фабрика апплета Clipman"
+
+#: data/org.mate.panel.ClipmanApplet.mate-panel-applet.desktop.in:7
+msgid "Factory for the clipboard manager applet"
+msgstr "Фабрика апплета менеджера буфера обмена"
+
+#: data/org.mate.panel.ClipmanApplet.mate-panel-applet.desktop.in:10
+msgid "Clipboard Manager"
+msgstr "Менеджер буфера обмена"
+
+#: data/org.mate.panel.ClipmanApplet.mate-panel-applet.desktop.in:11
+msgid "View and manage clipboard history"
+msgstr "Просмотр истории буфера обмена и управление её записями"
